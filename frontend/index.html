@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMG Monitoring Dashboard</title>
+    <link rel="icon" href="styles/icon.png" type="image/icon+xml">
+    <link rel="stylesheet" href="styles/dashboard.css">
+    <script src="https://www.gstatic.com/firebasejs/8.2.0/firebase.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <h1>EMG Muscle Monitor 
+            <span id="status-indicator" class="status-indicator offline"></span>
+        </h1>
+        
+        <div class="value-display" id="emg-value">--</div>
+        
+        <div class="timestamp" id="last-update">
+            Last update: <span id="time-text">Never</span>
+        </div>
+        
+        <button class="btn-3d" id="refresh-btn">
+            Refresh Data
+        </button>
+        
+        <div class="alert" id="alert-box">
+            WARNING: High muscle activity detected!
+        </div>
+    </div>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>
