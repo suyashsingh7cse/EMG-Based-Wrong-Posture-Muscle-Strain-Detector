@@ -121,9 +121,14 @@ The Firebase backend used during development is currently inactive. Firebase cre
 * Wearable miniaturised hardware design
 * Personalised posture correction recommendations
 
+
 ## 👨‍💻 Author
 
 **Suyash Singh**
 B.Tech Computer Science & Engineering
 Galgotias University
 GitHub: https://github.com/suyashsingh7cse
+
+## 📄 Copyright
+
+© 2026 Suyash Singh. All Rights Reserved.
