@@ -43,6 +43,20 @@ The Firebase backend used during development is currently inactive. Firebase cre
 * 5V Rechargeable Battery Module
 * Connecting Wires and Breadboard
 
+### Final Hardware Setup
+The final implementation uses an ESP32 microcontroller with Firebase cloud integration for real-time EMG monitoring and posture analysis.
+
+<p align="center">
+  <img src="docs/hardware-setup.png" alt="Final Hardware Setup" width="700">
+</p>
+
+### Prototype Simulation (Tinkercad)
+The figure below shows the initial Arduino-based prototype used to validate EMG monitoring, LCD display, and alert generation logic before implementing the final ESP32-based system.
+
+<p align="center">
+  <img src="docs/tinkercad-prototype.png" alt="Tinkercad Prototype" width="700">
+</p>
+
 ## 💻 Software & Technologies
 
 * Python
