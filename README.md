@@ -24,7 +24,7 @@ The Firebase backend used during development is currently inactive. Firebase cre
 
 * Real-time EMG signal acquisition
 * Poor posture and muscle strain detection
-* Visual feedback using LEDs
+* OLED/LCD-based live status display
 * Audible alerts using a piezo buzzer
 * Live dashboard for monitoring EMG readings
 * Cloud-based data logging using Firebase
@@ -40,18 +40,28 @@ The Firebase backend used during development is currently inactive. Firebase cre
 * Red LED (Poor Posture Indicator)
 * Piezo Buzzer
 * Push Button
+* Arduino IDE
 * 5V Rechargeable Battery Module
 * Connecting Wires and Breadboard
 
-### Final Hardware Setup
-The final implementation uses an ESP32 microcontroller with Firebase cloud integration for real-time EMG monitoring and posture analysis.
+## 📸 Project Images
+
+### System Architecture
+Overall architecture of the EMG-based posture monitoring system and data flow.
 
 <p align="center">
-  <img src="docs/hardware-setup.png" alt="Final Hardware Setup" width="700">
+  <img src="docs/system-architecture.png" alt="System Architecture" width="700">
 </p>
 
-### Prototype Simulation (Tinkercad)
-The figure below shows the initial Arduino-based prototype used to validate EMG monitoring, LCD display, and alert generation logic before implementing the final ESP32-based system.
+### Hardware Setup
+Physical implementation of the prototype using sensors, ESP32, and output devices.
+
+<p align="center">
+  <img src="docs/hardware-setup.png" alt="Hardware Setup" width="700">
+</p>
+
+### Tinkercad Prototype
+This represents an early Tinkercad-based prototype used for testing EMG monitoring and alert logic. The final implementation utilizes an ESP32 microcontroller with Firebase cloud integration.
 
 <p align="center">
   <img src="docs/tinkercad-prototype.png" alt="Tinkercad Prototype" width="700">
@@ -86,7 +96,8 @@ EMG-Based-Wrong-Posture-Muscle-Strain-Detector/
 ├── docs/
 │   ├── circuit-diagram.png
 │   ├── system-architecture.png
-│   └── hardware-setup.jpg
+│   ├── hardware-setup.png
+│   └── tinkercad-prototype.png
 ├── data/
 │   └── sample_emg_data.json
 ├── requirements.txt
@@ -116,12 +127,6 @@ EMG-Based-Wrong-Posture-Muscle-Strain-Detector/
 5. Data is transmitted to Firebase through Wi-Fi.
 6. Users monitor EMG values using the web dashboard.
 7. Firebase configuration values have been replaced with placeholders for security reasons. Create your own Firebase project and update the configuration before running the application.
-
-## 📸 Project Images
-
-* Circuit Diagram (`docs/circuit-diagram.png`)
-* System Architecture (`docs/system-architecture.png`)
-* Hardware Setup (`docs/hardware-setup.jpg`)
 
 ## ⚠️ Note
 
