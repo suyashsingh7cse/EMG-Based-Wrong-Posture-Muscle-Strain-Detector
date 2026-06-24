@@ -6,10 +6,6 @@ An IoT-based wearable system that detects poor posture and muscle strain by moni
 
 Poor posture and prolonged muscle strain can lead to back pain, fatigue, and musculoskeletal disorders. This project provides an affordable, real-time monitoring system that continuously acquires EMG signals from upper back muscles, analyzes muscle activity, and alerts users when abnormal strain or poor posture is detected.
 
-## ⚠️ Note
-
-The Firebase backend used during development is currently inactive. Firebase credentials and production database exports have been removed from this repository for security reasons. A sample dataset is included for educational and demonstration purposes.
-
 ## 🧪 Simulation & Testing
 
 - `game.py` uses randomly generated EMG values to simulate sensor readings for graph visualisation and testing.
@@ -17,8 +13,6 @@ The Firebase backend used during development is currently inactive. Firebase cre
 - When `USE_MOCK_DATA = True`, synthetic EMG values are generated for dashboard development and demonstrations.
 - When `USE_MOCK_DATA = False`, real-time EMG readings are acquired from the ESP32 and MyoWare sensors through serial communication.
 - Firebase configuration values in this repository are placeholders and must be replaced with your own Firebase credentials before deployment.
-
-## 🎯 Future Enhancements
 
 ## ✨ Features
 
@@ -44,6 +38,17 @@ The Firebase backend used during development is currently inactive. Firebase cre
 * 5V Rechargeable Battery Module
 * Connecting Wires and Breadboard
 
+## 💻  Software & Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white)
+![IoT Architecture](https://img.shields.io/badge/IoT-Architecture-blue)
+
+
 ## 📸 Project Images
 
 ### System Architecture
@@ -66,22 +71,6 @@ This represents an early Tinkercad-based prototype used for testing EMG monitori
 <p align="center">
   <img src="docs/tinkercad-prototype.png" alt="Tinkercad Prototype" width="700">
 </p>
-
-
-## 💻  Software & Technologies
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white)
-![IoT-Architecture-blue)
 
 
 ## 📂 Project Structure
@@ -137,7 +126,7 @@ EMG-Based-Wrong-Posture-Muscle-Strain-Detector/
 
 ## ⚠️ Note
 
-The Firebase backend used during development is currently inactive. Firebase credentials and production database exports have been removed from this repository for security reasons. A sample dataset is included for educational and demonstration purposes.
+The Firebase backend used during development is currently inactive. Firebase credentials and production database exports have been removed from this repository for security reasons. Configuration values in this repository are placeholders and must be replaced with your own Firebase credentials before deployment. A sample dataset is included for educational and demonstration purposes.
 
 ## 🎯 Future Enhancements
 
@@ -150,10 +139,11 @@ The Firebase backend used during development is currently inactive. Firebase cre
 
 ## 👨‍💻 Author
 
-**Suyash Singh**
-B.Tech Computer Science & Engineering
+**[Suyash Singh](https://github.com/suyashsingh7cse)**  
+B.Tech in Computer Science & Engineering  
 Galgotias University
-GitHub: https://github.com/suyashsingh7cse
+
+---
 
 ## 📄 Copyright
 
