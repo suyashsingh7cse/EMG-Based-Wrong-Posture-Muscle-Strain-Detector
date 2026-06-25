@@ -122,7 +122,8 @@ EMG-Based-Wrong-Posture-Muscle-Strain-Detector/
 4. LEDs and the buzzer provide immediate feedback.
 5. Data is transmitted to Firebase through Wi-Fi.
 6. Users monitor EMG values using the web dashboard.
-7. Firebase configuration values have been replaced with placeholders for security reasons. Create your own Firebase project and update the configuration before running the application.
+7. Firebase configuration values have been replaced with placeholders for security reasons. 
+8. Create your own Firebase project and update the configuration before running the application.
 
 ## ⚠️ Note
 
